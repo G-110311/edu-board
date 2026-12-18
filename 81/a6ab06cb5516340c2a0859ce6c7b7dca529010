@@ -1,0 +1,609 @@
+web/src/ui/placement.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-39
+server/src/modelActivity.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-80
+web/src/images/assets.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-233
+server/src/routes/harness.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-190
+web/src/bank/BankSmartDialog.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-247
+web/src/bank/bankOps.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-478
+server/src/shared/subjects.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-177
+server/src/storage/repo.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-2490
+web/src/cards/heights.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-42
+web/src/cards/branchPresets.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-295
+web/src/cards/arrange.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-189
+scripts/check-images.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-222
+web/index.html
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-16
+web/src/harness/FirstAiSetup.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-85
+web/src/ai/knowledge.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-45
+server/src/bankImport/imageFigures.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-206
+web/src/board/boardActions.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-61
+scripts/check-bank-folder-import.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-917
+web/src/ai/drafts.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-128
+scripts/dev-bun.mjs
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-36
+web/src/cards/branch.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-106
+scripts/check-questions.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-362
+web/src/ui/ContextMenu.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-226
+web/src/board/camera.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-48
+web/src/exam/PaperPane.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-146
+scripts/check-tabs.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-99
+web/src/figures/ai/FigureStudio.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-465
+web/src/images/backup.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-86
+web/src/cards/TreePanel.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-196
+server/src/shared/chem.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-340
+server/src/routes/misc.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-158
+web/src/inspector/BranchCustom.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-99
+server/src/jobs.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-80
+web/src/knowledge/obsidianPhysics.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-996
+web/src/cards/CardLayer.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-146
+web/src/ui/Toolbar.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-375
+desktop-bun/electrobun.config.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-55
+web/src/harness/TokenUsagePanel.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-164
+web/src/board/geometry.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-290
+web/src/persistence/migrateLocal.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-138
+docs/STARTUP-RECOVERY.md
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-50
+web/src/ai/compose.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-88
+web/src/board/types.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-108
+web/src/subjects/chem.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-2
+server/src/bankImport/parsers/json.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-95
+server/src/bankImport/localOcr.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-688
+server/src/auth.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-25
+web/src/board/arrange.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-39
+web/src/subjects/subjects.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-47
+web/src/ai/genSession.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-1124
+web/src/ai/QuickBar.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-452
+scripts/lib/fake-idb.mjs
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-106
+web/src/harness/api.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-396
+web/src/App.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-1061
+web/src/inspector/SessionDetail.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-167
+server/src/routes/common.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-31
+web/src/ai/useKnowledgeSuggest.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-53
+scripts/update-token-prices.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-30
+web/src/ui/math.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-34
+server/src/routes/bankExtract.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-227
+server/src/harness/orchestrator.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-394
+web/src/ui/controls.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-492
+web/src/images/imageFormat.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-184
+docs/EXAM-PAPER.md
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-99
+web/src/persistence/api.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-96
+server/src/harness/store.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-663
+web/src/harness/desktopBridge.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-109
+desktop-bun/src/bun/index.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-752
+web/src/ui/SaveStatus.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-71
+web/src/subjects/SubjectField.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-28
+web/src/exam/basketOps.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-55
+server/src/harness/crypto.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-85
+web/src/ui/BoardSwitcher.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-220
+web/src/controls.css
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-233
+server/src/knowledgeGraph.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-534
+web/src/cards/links.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-81
+web/src/export/pdf.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-100
+server/src/index.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-31
+server/src/shared/normalize.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-17
+server/src/start.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-75
+web/src/ui/inputModality.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-16
+server/src/routes/bankFolderImport.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-449
+web/src/subjects/units.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-2
+web/src/figures/ai/boardFigure.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-250
+server/src/bankImport/aiArrange.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-211
+scripts/check-harness.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-787
+server/src/bankImport/scan.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-248
+web/src/figures/ai/AiFigurePanel.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-454
+scripts/check-collapse-paper.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-179
+web/src/cards/layout.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-204
+web/src/exam/Workspace.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-1319
+web/src/ai/typeMix.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-140
+scripts/check-subjects.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-353
+web/src/export/questionHtml.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-202
+web/src/persistence/startup.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-151
+web/src/cards/KpChips.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-57
+server/src/routes/recognize.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-80
+web/src/ui/menuItems.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-284
+web/src/exam/basket.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-42
+web/src/figures/FigureCropper.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-147
+web/src/persistence/storage.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-501
+web/src/cards/provenance.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-147
+docs/FIGURES-EXTRA-TREE.md
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-152
+web/src/images/insert.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-83
+web/src/figures/ai/autoAttach.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-31
+.gitignore
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-49
+web/src/lib/id.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-11
+docs/SUBJECTS.md
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-69
+server/src/figure/geometry.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-271
+web/src/ai/PreviewStep.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-92
+web/src/knowledge/knowledgeStore.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-117
+web/src/figures/ai/dsl.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-3
+web/src/main.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-29
+web/src/board/live.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-83
+server/src/harness/modelRouter.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-540
+web/src/ui/icons.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-76
+web/src/cards/deleteCard.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-41
+web/src/ai/composeOps.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-92
+web/src/ai/QuestionEditor.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-98
+web/src/ui/MathText.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-6
+web/src/board/interaction.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-554
+web/src/ui/usePeek.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-36
+web/src/board/render.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-201
+web/src/ux.css
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-697
+scripts/check-knowledge-graph.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-403
+server/src/figure/expr.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-245
+docs/MODEL-CALLS.md
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-58
+web/src/ai/TypePicker.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-156
+web/src/ai/types.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-228
+web/src/bank/BankEditDialog.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-722
+web/src/harness/contextStore.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-67
+web/src/cards/regenerate.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-67
+web/src/exam/PaperFontPicker.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-124
+server/src/storage/backup.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-125
+server/src/llm.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-586
+server/src/routes/generate.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-227
+web/src/knowledge/KnowledgeDrawer.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-1099
+web/src/ui/excerpt.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-31
+web/src/bank/types.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-185
+web/src/cards/normalize.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-83
+web/src/exam/typography.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-119
+server/src/shared/knowledgeGraph.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-392
+web/src/bank/BankDrawer.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-871
+server/src/schemas.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-420
+web/src/ui/SettingsPopover.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-221
+web/src/tutorial/Tutorial.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-208
+web/src/knowledge/KnowledgeGraphModal.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-2226
+web/src/board/CanvasView.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-325
+web/src/cards/BranchBuilder.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-228
+web/src/styles.css
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-845
+web/src/ui/BackupDialog.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-128
+web/src/bank.css
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-1053
+web/tsconfig.json
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-18
+web/src/ai/ModelStatus.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-70
+desktop-bun/hutch.lock
+  s_c80dd4b4ae406b::t_009441ddefed5d 1-21
+web/src/cards/MultiSelBar.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-50
+web/src/cards/collapse.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-38
+web/src/ui/Segmented.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-92
+server/src/bankImport/parsers/pdf.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-297
+web/src/lib/useLocal.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-36
+web/src/ai/ConfirmStep.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-170
+web/src/cards/tree.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-364
+web/src/exam/paperOps.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-254
+server/src/shared/knowledge.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-125
+web/src/exam/fields.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-99
+web/src/harness/CommandBar.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-499
+web/src/bank/BankImportPill.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-152
+scripts/check-figures.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-280
+server/src/harness/questionLoop.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-284
+scripts/repro-idb-hang.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-16
+scripts/check-bank.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-311
+web/src/ui/display.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-104
+web/src/ui/Toast.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-31
+server/src/usage.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-85
+server/src/routes/data.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-400
+web/src/export/paperPdf.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-387
+web/src/cards/locate.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-23
+web/src/ai/AiStatus.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-82
+web/src/cards/types.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-110
+web/src/export/paperLayout.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-85
+server/src/shared/units.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-243
+server/src/routes/knowledge.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-102
+web/src/tutorial/TourPractice.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-126
+server/src/bankImport/parsers/docx.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-370
+web/src/ui/ModelErrorDialog.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-223
+server/src/routes/figure.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-211
+web/src/ai/demo.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-30
+web/src/figures/FigureSizeControl.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-69
+web/src/board/store.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-343
+desktop-bun/src/bun/preload.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-279
+web/src/harness/TokenPriceEditor.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-47
+server/src/figure/index.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-25
+web/src/figures/FigureAttach.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-455
+docs/IMAGES-AND-LINKS.md
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-109
+docs/AI-FIGURES.md
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-153
+web/public/sw.js
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-50
+web/src/figures/model.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-258
+web/src/exam/outline.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-219
+web/src/ai/knowledgeOps.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-84
+web/src/harness/BackgroundRunPill.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-68
+server/src/routes/settings.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-274
+package-lock.json
+  s_c80dd4b4ae406b::t_11e22ef891716d 1-2727
+web/src/figures/FigureImage.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-53
+web/src/figures/ai/boardFigureOps.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-81
+scripts/check-ux.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-1227
+server/src/app.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-140
+server/.env.example
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-68
+web/src/ui/uiStore.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-222
+server/src/harness/skills.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-100
+web/src/inspector/QuestionInspector.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-731
+web/src/tutorial/script.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-141
+web/src/cards/regenBusy.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-50
+web/src/exam/types.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-73
+scripts/check-startup.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-191
+server/src/errors.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-52
+web/src/ai/ComposeDialog.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-295
+web/vite.config.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-26
+web/src/ui/SocialPanel.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-286
+desktop-bun/.gitignore
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-7
+web/src/bank/importStore.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-345
+docs/UX.md
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-186
+web/src/ai/api.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-332
+web/src/figures/ai/FigureSketch.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-97
+desktop-bun/README.md
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-34
+web/src/ui/ChoiceDialog.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-96
+web/src/cards/cardOps.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-110
+server/src/shared/typeMix.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-106
+server/src/bankImport/imageUtils.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-571
+scripts/smoke.mjs
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-107
+web/src/inspector/KnowledgeEditor.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-108
+web/src/ai/extra.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-73
+server/src/config.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-137
+web/src/cards/QuestionCardView.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-446
+web/src/fx/RevealOverlay.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-306
+web/src/bank/seed.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-171
+web/src/board/useStore.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-7
+docs/STORAGE.md
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-113
+web/src/ui/TextEditor.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-66
+web/src/fx/pointcloud.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-240
+scripts/check-llm.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-504
+web/src/export/paperFormat.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-158
+web/src/knowledge/api.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-206
+web/src/cards/CardPopovers.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-234
+server/src/bankImport/runner.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-949
+web/src/vite-env.d.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-3
+web/src/export/answerSheetPdf.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-361
+web/package.json
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-28
+server/src/harness/tokenPrices.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-171
+server/package.json
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-23
+scripts/check-sqlite.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-646
+server/src/prompts.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-378
+server/src/harness/verifiers.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-190
+web/src/ai/ConfirmChips.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-185
+web/src/figures/ai/aiFigure.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-144
+server/src/storage/sqlite.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-558
+desktop-bun/hutch.config.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-12
+web/src/harness/SettingsDialog.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-1192
+web/src/persistence/db.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-264
+web/src/exam/PaperLayoutPicker.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-51
+web/src/exam/paperStore.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-371
+server/src/imageGen.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-501
+web/src/harness/harness.css
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-1924
+server/src/bankImport/parsers/text.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-180
+desktop-bun/package.json
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-10
+web/src/inspector/Drawer.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-84
+web/src/figures/ai/render.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-1653
+web/src/images/importImage.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-153
+scripts/dev.mjs
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-19
+web/src/ui/Menu.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-370
+package.json
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-41
+web/src/ai/GradeField.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-59
+web/src/figures/ai/FigureDrawingAnim.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-86
+web/src/figures/QuestionFigureView.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-21
+web/src/workspace.css
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-238
+web/src/export/download.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-21
+scripts/check-filenames.mts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-87
+server/src/figure/spec.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-701
+web/src/ui/UpdateNotice.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-140
+web/src/fx/measure.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-45
+web/src/ui/boardMenus.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-311
+web/src/ai/snapshot.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-164
+web/src/ai/DraftLayer.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-659
+web/src/figures/figureAssets.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-117
+web/src/bank/BankFolderImport.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-1224
+web/src/cards/ProvenanceLayer.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-328
+web/src/persistence/autosave.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-286
+web/src/ui/ExternalLink.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-35
+web/src/harness/tokenUsage.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-39
+server/tsconfig.json
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-15
+web/src/ai/ParamsStep.tsx
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-83
+web/src/export/png.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-97
+LICENSE
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-661
+web/public/favicon.svg
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-22
+web/src/harness/runStore.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-172
+desktop-bun/tsconfig.json
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-23
+web/src/bank/api.ts
+  s_c80dd4b4ae406b::t_f90fc6b5d3e82a 1-298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "81a6ab06cb5516340c2a0859ce6c7b7dca529010",
+  "prompts": {},
+  "sessions": {
+    "s_c80dd4b4ae406b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2890d-345e-7751-95b1-4390c7f4e812",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "G-110311 <861763896@qq.com>"
+    }
+  }
+}
